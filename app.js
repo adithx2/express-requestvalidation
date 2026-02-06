@@ -11,7 +11,7 @@ app.use('/register',registerRouters)
 
 app.get('/register',(req,res)=>{
 
-    res.send("Server started")
+    res.send("Get user")
 })
 
 app.listen(3000,()=>{
